@@ -1,4 +1,4 @@
-from typing import Iterable, Optional, List, Set, Tuple
+from typing import Iterable, Optional, List, Set
 from itertools import combinations_with_replacement, combinations, permutations
 
 OPS = ["+", "-", "*", "/"]
